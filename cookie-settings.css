@@ -459,6 +459,10 @@
 }
 
 @media (max-width: 736px) {
+  .site-main > .inner {
+    --padding-horizontal: 1.25rem;
+  }
+
   .site-main > .inner > .testimonial-section {
     margin-top: 2.625rem;
     max-width: 100%;
@@ -481,7 +485,7 @@
     gap: 1.5rem;
     min-height: 0;
     padding: 1.5rem 1.5rem 1.35rem;
-    width: min(42rem, calc(100vw - 3rem));
+    width: min(42rem, calc(100vw - 1.875rem));
   }
 
   .testimonial-image {
@@ -542,6 +546,12 @@
 
   .cookie-pill {
     min-width: 8rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-main > .inner {
+    --padding-horizontal: 0.9375rem;
   }
 }
 .site-nav {
